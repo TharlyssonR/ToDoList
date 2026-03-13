@@ -1,0 +1,78 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: 
+    rgb(42, 218, 159);
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.container{
+    background-color: white;
+    padding: 20px;
+    border-radius: 9px;
+    width: 350px;
+    box-shadow: 0.4px 10px rgba(0, 0, 0, 0.1);
+}
+h1{
+    text-align: center;
+}
+.input-area{
+    display: flex;
+    gap: 10px;
+}
+.input-tarefa{
+    flex: 1;
+    padding: 8px;
+
+}
+.adicionar-btn{
+    padding: 8px 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.adicionar-btn:hover{
+    background-color:#45a049;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eee;
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+.btn-concluir{
+    background-color: #2196F3; /* azul */
+    color: white;
+    
+   
+}
+
+.btn-concluir:hover{
+    background-color: #0b7dda;
+}
+
+.btn-excluir{
+    background-color: red;
+    color: white;
+  
+}
+
+.btn-excluir:hover{
+    background-color: darkred;
+}
+.concluida{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
